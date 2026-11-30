@@ -3,7 +3,7 @@
 # 🏁 CLUTCH & BUCKSHOT 💥
 ### *PSX Combat Racer with a 2D Perspective Cabin, Hinged Mechanic Bay & 8-Gun Armory*
 
-[![Play Live on GitHub Pages](https://img.shields.io/badge/PLAY_ONLINE-GITHUB_PAGES-ffb020?style=for-the-badge&logo=githubpages&logoColor=141619)](https://thinkypadd.github.io/clutch-duck-and-buckshot/)
+[![Play Live on GitHub Pages](https://img.shields.io/badge/PLAY_ONLINE-GITHUB_PAGES-ffb020?style=for-the-badge&logo=githubpages&logoColor=141619)](https://klosop.github.io/clutch-duck-and-buckshot/)
 [![Three.js](https://img.shields.io/badge/3D_ENGINE-Three.js-000000?style=for-the-badge&logo=three.js&logoColor=white)](https://threejs.org/)
 [![Vite](https://img.shields.io/badge/BUNDLER-Vite_6-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vitejs.dev/)
 [![License](https://img.shields.io/badge/LICENSE-MIT-2ea44f?style=for-the-badge)](LICENSE)
@@ -17,7 +17,7 @@
       ╚══════════════════════════════════════════════════════════════════════╝
 ```
 
-<img src="https://raw.githubusercontent.com/thinkypadd/clutch-duck-and-buckshot/main/public/banner.svg" alt="Clutch and Buckshot PSX Drive-By Combat Racer Banner" width="100%"/>
+<img src="https://raw.githubusercontent.com/Klosop/clutch-duck-and-buckshot/main/public/banner.svg" alt="Clutch and Buckshot PSX Drive-By Combat Racer Banner" width="100%"/>
 
 </div>
 
@@ -30,7 +30,7 @@
 You start with **`$0` cash**, a **`74 Rustbucket`** (a three-speed starter car with no nitrous and an empty trunk), and an **`M1911 .45 Pistol`** on the visor. Cars accelerate automatically up to the ceiling of their active gear. Wrecked rival cars remain burning on the circuit for the rest of the race. Win by finishing first after three laps or by wiping out every rival car on the track.
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/thinkypadd/clutch-duck-and-buckshot/main/public/cockpit-view.svg" alt="2D Perspective Cabin view with live rearview mirror, H-pattern shifter, and visor weapon" width="100%"/>
+  <img src="https://raw.githubusercontent.com/Klosop/clutch-duck-and-buckshot/main/public/cockpit-view.svg" alt="2D Perspective Cabin view with live rearview mirror, H-pattern shifter, and visor weapon" width="100%"/>
   <p><em>In-race perspective cabin: round steering wheel, sliding H-gate, live rearview mirror, and passenger visor weapons.</em></p>
 </div>
 
@@ -79,7 +79,7 @@ Menus open in stationary 3D rooms with manual drag orbit, scroll-wheel zoom, pre
 5. **Gun Shop & Workbench:** Select any of the **8 weapons** from the wall pegboard and preview **5 attachment slots** under 3x pixel zoom.
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/thinkypadd/clutch-duck-and-buckshot/main/public/mechanic-bay.svg" alt="3D Mechanic Workshop Bay with open panels and subsystem inspection" width="100%"/>
+  <img src="https://raw.githubusercontent.com/Klosop/clutch-duck-and-buckshot/main/public/mechanic-bay.svg" alt="3D Mechanic Workshop Bay with open panels and subsystem inspection" width="100%"/>
   <p><em>Mechanic Workshop Bay: live 3D preview, hinged panels (hood, doors, trunk), and manual 360° orbit.</em></p>
 </div>
 
@@ -109,7 +109,7 @@ Menus open in stationary 3D rooms with manual drag orbit, scroll-wheel zoom, pre
 ## 🔫 8-Gun Arsenal & 6 Manual Reload Systems
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/thinkypadd/clutch-duck-and-buckshot/main/public/gun-shop.svg" alt="3D Gun Shop Pegboard Wall and 3X Zoomable Pixel Workbench" width="100%"/>
+  <img src="https://raw.githubusercontent.com/Klosop/clutch-duck-and-buckshot/main/public/gun-shop.svg" alt="3D Gun Shop Pegboard Wall and 3X Zoomable Pixel Workbench" width="100%"/>
   <p><em>Gun Shop Armory: pegboard wall plaques, 3x pixel workbench, and preview-before-buy upgrades.</em></p>
 </div>
 
@@ -129,7 +129,7 @@ Menus open in stationary 3D rooms with manual drag orbit, scroll-wheel zoom, pre
 ## 🚀 Local Development
 
 ```bash
-git clone https://github.com/thinkypadd/clutch-duck-and-buckshot.git
+git clone https://github.com/Klosop/clutch-duck-and-buckshot.git
 cd clutch-duck-and-buckshot
 npm install
 npm test
@@ -144,4 +144,4 @@ Open `http://localhost:5173` in your browser.
 
 GitHub Actions runs tests and builds on every push to `main`, then publishes to GitHub Pages:
 
-👉 **[https://thinkypadd.github.io/clutch-duck-and-buckshot/](https://thinkypadd.github.io/clutch-duck-and-buckshot/)**
+👉 **[https://klosop.github.io/clutch-duck-and-buckshot/](https://klosop.github.io/clutch-duck-and-buckshot/)**
